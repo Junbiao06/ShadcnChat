@@ -1,0 +1,33 @@
+{
+  "conversationId": "BK8YzT6LvvON5sFx",
+  "userId": "user_39mxNSuK2NpKGAm5Q2Xjh9XIgB3",
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "nh "
+        }
+      ],
+      "id": "XBxCdanE6QyIlisL",
+      "role": "user"
+    },
+    {
+      "id": "",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "Hello! How can I assist you today?",
+          "state": "done"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "deepseek-ai/DeepSeek-V3.2"
+  }
+}

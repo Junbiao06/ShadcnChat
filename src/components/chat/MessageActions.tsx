@@ -34,7 +34,7 @@ const MessageActions = ({
       <Button
         variant={"ghost"}
         size={"icon"}
-        onClick={() => regenerate()}
+        onClick={() => regenerate({ messageId: id })}
         disabled={!(status === "ready" || status === "error")}
       >
         <RefreshCw />

@@ -1,0 +1,33 @@
+{
+  "conversationId": "swUClrmEo7ouawBt",
+  "userId": "user_39mxNSuK2NpKGAm5Q2Xjh9XIgB3",
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "你好"
+        }
+      ],
+      "id": "snfYzYGk5TwiuLjr",
+      "role": "user"
+    },
+    {
+      "id": "",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "你好",
+          "state": "streaming"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "deepseek-ai/DeepSeek-V3.2"
+  }
+}

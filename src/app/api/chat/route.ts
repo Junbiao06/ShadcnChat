@@ -12,6 +12,8 @@ export async function POST(req: Request) {
   const { conversationId, messages, model }: ChatMessageRequest =
     await req.json();
 
+  console.log("Chat API called:", { conversationId, messagesCount: messages.length, model, userId: user?.id });
+
   const myOpenAI = createOpenAI({
     apiKey: process.env.API_KEY,
     baseURL: process.env.BASE_URL,
@@ -22,6 +24,7 @@ export async function POST(req: Request) {
     try {
       const previousMessages = await loadChat(conversationId);
       allMessages = [...previousMessages, ...messages];
+      console.log("Loaded previous messages:", previousMessages.length);
     } catch (error) {
       console.error("Failed to load chat history:", error);
     }
@@ -38,6 +41,7 @@ export async function POST(req: Request) {
   });
 
   if (conversationId) {
+    console.log("Will save chat with conversationId:", conversationId);
     return result.toUIMessageStreamResponse({
       originalMessages: allMessages,
       onFinish: async ({ messages: finalMessages }) => {
@@ -46,12 +50,19 @@ export async function POST(req: Request) {
             console.error("Cannot save chat: User not authenticated");
             return;
           }
+          console.log("Saving chat:", {
+            conversationId,
+            messagesCount: finalMessages.length,
+            userId: user.id,
+            model
+          });
           await saveChat({
             conversationId,
             messages: finalMessages,
             userId: user.id,
-            // model,
+            model,
           });
+          console.log("Chat saved successfully");
         } catch (error) {
           console.error("Failed to save chat in onFinish callback:", error);
         }

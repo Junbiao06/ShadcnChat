@@ -1,0 +1,58 @@
+{
+  "conversationId": "kEojoXcOpcsG2p5z",
+  "userId": "user_39mxNSuK2NpKGAm5Q2Xjh9XIgB3",
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "hb"
+        }
+      ],
+      "id": "R0Aqw6msY0xQ8xlO",
+      "role": "user"
+    },
+    {
+      "id": "",
+      "role": "assistant",
+      "parts": []
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "hb"
+        }
+      ],
+      "id": "R0Aqw6msY0xQ8xlO",
+      "role": "user"
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "你好"
+        }
+      ],
+      "id": "OnZE0F0tuiMqsN3g",
+      "role": "user"
+    },
+    {
+      "id": "",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "你好！很高兴见到你！😊 有什么我可以帮助你的吗？",
+          "state": "done"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "deepseek-ai/DeepSeek-V3.2"
+  }
+}

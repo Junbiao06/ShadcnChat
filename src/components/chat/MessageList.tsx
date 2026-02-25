@@ -1,17 +1,21 @@
-"use client";
-
 import { cn } from "@/lib/utils";
 import { UIMessage } from "ai";
 import { useEffect, useRef } from "react";
 
 import CustomMarkdownText from "../markdown/CustomMarkdownText";
 import MessageActions from "./MessageActions";
-import { useChat } from "@ai-sdk/react";
+import { UseChatHelpers } from "@ai-sdk/react";
 
-const MessageList = ({ messages }: { messages: UIMessage[] }) => {
+const MessageList = ({
+  messages,
+  regenerate,
+  status
+}: {
+  messages: UIMessage[];
+  regenerate: UseChatHelpers<UIMessage>["regenerate"];
+  status: UseChatHelpers<UIMessage>["status"];
+}) => {
   const endRef = useRef<HTMLDivElement>(null);
-
-  const { regenerate, status } = useChat();
 
   useEffect(() => {
     if (status === "ready") {

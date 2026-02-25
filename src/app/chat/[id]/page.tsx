@@ -14,14 +14,14 @@ const ChatPage = () => {
   const currentModel = useChatStore((state) => state.currentModel);
   const { user } = useUser();
 
-  const { messages, status, sendMessage, stop } = useChat({
+  const { messages, status, sendMessage, stop, regenerate } = useChat({
     id: conversationId,
     transport: new DefaultChatTransport({
       api: "/api/chat",
       prepareSendMessagesRequest({ messages, id }) {
         return {
           body: {
-            id: conversationId,
+            conversationId: conversationId,
             messages: messages,
             model: currentModel,
           },
@@ -33,7 +33,7 @@ const ChatPage = () => {
 
   return (
     <div className="flex flex-col h-[calc(100vh-4rem)]">
-      <MessageList messages={messages} />
+      <MessageList messages={messages} regenerate={regenerate} status={status} />
       <div className="mx-4 my-2 sm:mx-12 sm:my-4">
         <ChatInput status={status} sendMessage={sendMessage} stop={stop} />
       </div>
