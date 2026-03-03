@@ -1,0 +1,33 @@
+{
+  "conversationId": "aJJqkT8Q563Io0CW",
+  "userId": "user_39mxNSuK2NpKGAm5Q2Xjh9XIgB3",
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "给我一个表格"
+        }
+      ],
+      "id": "eBdwBBSqfJ4eyo2i",
+      "role": "user"
+    },
+    {
+      "id": "",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "| 项目         | 描述                     | 示例               |\n|--------------|--------------------------|--------------------|\n| 名称         | 项目或事物的名称         | 示例项目           |\n| 类别         | 所属分类或类型           | 技术类             |\n| 状态         | 当前进展或状态           | 进行中             |\n| 创建日期     | 项目开始的日期           | 2024-01-15         |\n| 负责人       | 主要负责的人员           | 张三               |\n| 备注         | 额外说明或补充信息       | 这是一个示例表格   |\n\n如果需要调整内容或添加更多列，请告诉我！",
+          "state": "done"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "deepseek-ai/DeepSeek-V3.2"
+  }
+}

@@ -42,7 +42,7 @@ const ChatInput = ({ status, sendMessage, stop }: ChatInputType) => {
   };
 
   return (
-    <InputGroup className="rounded-4xl pt-2 px-2 border shadow-lg">
+    <InputGroup className="rounded-4xl pt-2 px-2 border shadow-lg bg-input">
       <InputGroupTextarea
         placeholder="任何问题尽管问～"
         className="placeholder:text-md px-8 pt-4 overflow-y-auto resize-none"

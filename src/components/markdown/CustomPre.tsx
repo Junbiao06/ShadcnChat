@@ -3,6 +3,7 @@
 import { Check, Copy } from "lucide-react";
 import { useState } from "react";
 import { Button } from "../ui/button";
+import { cn } from "@/lib/utils";
 
 const CustomPre = ({ children, ...props }: any) => {
   const [copied, setCopied] = useState(false);
@@ -29,8 +30,7 @@ const CustomPre = ({ children, ...props }: any) => {
   };
 
   return (
-    // <div className="relative group my-4 max-w-[calc(100%_-_500px)]">
-    <div className="relative group my-4 max-w-full">
+    <div className={cn("relative group my-4", "max-w-full")}>
       <Button
         onClick={handleCopy}
         className="absolute top-3 right-3 transition-opacity bg-gray-800/80 hover:bg-gray-700/80 text-white"
@@ -45,8 +45,8 @@ const CustomPre = ({ children, ...props }: any) => {
       </Button>
 
       <pre
-        className="bg-codeblock p-4 rounded-lg overflow-x-auto border border-gray-200 dark:border-gray-800 shadow-md"
         {...props}
+        className="block bg-codeblock p-4 rounded-lg overflow-x-auto border border-gray-200 dark:border-gray-800 shadow-md"
       >
         {children}
       </pre>

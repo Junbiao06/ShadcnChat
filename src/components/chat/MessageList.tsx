@@ -22,6 +22,7 @@ const MessageList = ({
       endRef.current?.scrollIntoView({ behavior: "smooth" });
     }
   }, [messages.length, status]);
+  
 
   return (
     <div className="flex-1 overflow-y-auto px-4 md:px-18 xl:px-32 pt-12 pb-32 flex flex-col gap-12">

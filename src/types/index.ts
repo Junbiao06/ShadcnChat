@@ -43,3 +43,16 @@ export interface ChatRecordProps {
     model: string;
   };
 }
+
+import { create } from "zustand"
+
+interface User {
+  gourd: {
+    oneChild: string
+    twoChild: string
+    threeChild: string
+  }
+  updateGourd: () => void
+}
+
+
